@@ -1,0 +1,10 @@
+Hello {name},
+
+I hope you are doing well.
+
+Please check the attachment for complete details.
+
+Thank you for your valuable time and consideration.
+
+Best Regards,
+Ayesha
